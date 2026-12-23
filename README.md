@@ -36,7 +36,7 @@
 | [baringo-staff-monitor](https://github.com/brian-chebon/baringo-staff-monitor) | Field-activity tracking for Baringo County Government: GPS-verified visits, photo reports, admin dashboards · [live](https://bcg-staff-app.web.app) | Flutter, Firebase |
 | [tugen-app](https://github.com/brian-chebon/tugen-app) | Tugen (Kalenjin) language-learning app with spaced repetition and offline sync | Flutter, Riverpod, Drift, Supabase |
 | [jet_strike_dartstream](https://github.com/brian-chebon/jet_strike_dartstream) | Side-scrolling jet shooter rebuilt in Flutter and Flame, with DartStream feature flags and telemetry | Flutter, Flame, Dart |
-| [DigiFarm Advisor](https://github.com/brian-chebon/DigiFarm-Advisor-) | Marketplace and advisory prototype for Kenyan smallholder farmers, with M-PESA STK Push and USSD | Flutter, Dart Frog, Supabase |
+| [DigiFarm Advisor](https://github.com/brian-chebon/digifarm-advisor) | Marketplace and advisory prototype for Kenyan smallholder farmers, with M-PESA STK Push and USSD | Flutter, Dart Frog, Supabase |
 
 ## Tech stack
 
